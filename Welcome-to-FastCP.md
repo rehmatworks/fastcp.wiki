@@ -1,4 +1,4 @@
-FastCP is an open source control panel for Ubuntu servers that lets webmasters host and manage multiple PHP websites including WordPress and Laravel easily and securely. Unlike other control panels, FastCP doesn't offer a lot of features and it is aimed at a single purpose, that is to serve websites securely and at speed.
+[FastCP](https://fastcp.org) is an open source control panel for Ubuntu servers that lets webmasters host and manage multiple PHP websites including WordPress and Laravel easily and securely. Unlike other control panels, FastCP doesn't offer a lot of features and it is aimed at a single purpose, that is to serve websites securely and at speed.
 
 You should consider FastCP if you are:
 * Looking to just serve PHP websites fast
