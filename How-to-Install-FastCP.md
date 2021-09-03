@@ -14,4 +14,4 @@ If the requirements are met, sign in as root or sudo user and execute this comma
 cd /home && curl -o latest https://fastcp.org/latest.sh && bash latest
 ```
 
-That's it. FastCP will take several minutes to install the required software. Once the installation is complete, you should be able to log into FastCP at https://your-server-ip:2050 using root password.
+That's it. FastCP will take several minutes to install the required software. Once the installation is complete, you should be able to log into FastCP at `https://your-server-ip:2050` using root password.
